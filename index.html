@@ -3,20 +3,91 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My First Website</title>
+
+    <title>Royal Bites | Restaurant</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <h1>Welcome to My Website!</h1>
+    <!-- Navigation Bar -->
+    <header>
+        <nav>
+            <h2 class="logo">Royal Bites</h2>
 
-    <h2>My Website Development Business</h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <p>I am learning HTML, CSS and JavaScript.</p>
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <h1>Welcome to Royal Bites</h1>
 
-    <p>This is my first website created using manual coding.</p>
+        <p>Experience delicious food and unforgettable taste.</p>
 
-    <button>Contact Me</button>
+        <a href="#menu" class="btn">Explore Our Menu</a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Our Restaurant</h2>
+
+        <p>
+            Royal Bites offers delicious food,
+            fresh ingredients and wonderful service.
+        </p>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu">
+        <h2>Our Popular Menu</h2>
+
+        <div class="menu-container">
+
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=800&q=80" alt="Chicken Biryani">
+                <h3>Chicken Biryani</h3>
+                <p>Delicious traditional biryani.</p>
+                <h4>₹180</h4>
+            </div>
+
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7" alt="Paneer Butter Masala">
+                <h3>Paneer Butter Masala</h3>
+                <p>Rich and creamy paneer curry.</p>
+                <h4>₹160</h4>
+            </div>
+
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b" alt="Veg Fried Rice">
+                <h3>Veg Fried Rice</h3>
+                <p>Fresh and tasty fried rice.</p>
+                <h4>₹120</h4>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+
+        <p>Visit Royal Bites and enjoy delicious food!</p>
+
+        <p>Phone: +91 9876543210</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Royal Bites. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
 
 </body>
 </html>

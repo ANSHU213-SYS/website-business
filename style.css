@@ -1,41 +1,170 @@
-/* Main website styling */
+/* Basic Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f6f9;
-    color: #222222;
-    text-align: center;
-    padding: 50px;
+    background-color: #fffaf2;
+    color: #333;
 }
 
-/* Main heading */
-
-h1 {
-    color: #2563eb;
-    font-size: 36px;
+/* Navigation */
+header {
+    background-color: #222;
+    padding: 20px;
 }
 
-/* Subheading */
-
-h2 {
-    color: #333333;
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
-/* Paragraphs */
-
-p {
-    font-size: 18px;
-    line-height: 1.6;
+.logo {
+    color: #f5b041;
 }
 
-/* Contact button */
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
 
-button {
-    background-color: #2563eb;
+nav ul li a {
     color: white;
+    text-decoration: none;
+}
+
+/* Home Section */
+#home {
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+        url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+    min-height: 450px;
+}
+
+#home h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+#home p {
+    margin-bottom: 25px;
+}
+
+.btn {
+    background-color: #f5b041;
+    color: #222;
     padding: 12px 25px;
-    border: none;
-    border-radius: 6px;
-    font-size: 16px;
-    cursor: pointer;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* About and Contact */
+#about, #contact {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+#about h2, #contact h2 {
+    margin-bottom: 20px;
+}
+
+/* Menu */
+#menu {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #f3e5d0;
+}
+
+#menu h2 {
+    margin-bottom: 30px;
+}
+
+.menu-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.menu-item {
+    background-color: white;
+    padding: 25px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.menu-item h3 {
+    margin-bottom: 12px;
+}
+
+.menu-item h4 {
+    color: #a34a28;
+    margin-top: 15px;
+}
+
+/* Footer */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+.menu-item img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    #home h1 {
+        font-size: 30px;
+    }
+
+    .menu-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .menu-item {
+        width: 90%;
+    }
+}
+.menu-item {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.btn:hover {
+    background-color: #e09b25;
+    transition: 0.3s;
 }
